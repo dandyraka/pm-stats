@@ -1,6 +1,6 @@
 ## Weekly JKT48 PM Ranking
 
-Update: 2026-12-18 19:23:54  
+Update: 2026-12-18 23:15:19  
 Week range: 2026-12-07 → 2026-12-13
 
 Data source: JKT48 PM App
